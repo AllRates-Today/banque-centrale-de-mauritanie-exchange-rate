@@ -32,7 +32,7 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-15 by Banque Centrale de Mauritanie — 19 rates. Updated 2026-12-16.</summary>
+<summary>Table as text: published 2026-12-15 by Banque Centrale de Mauritanie (the API currently flags this table as stale) — 19 rates. Updated 2026-12-20.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
