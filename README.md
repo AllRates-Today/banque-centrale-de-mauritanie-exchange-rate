@@ -32,29 +32,29 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-21 by Banque Centrale de Mauritanie (the API currently flags this table as stale) — 19 rates. Updated 2026-12-26.</summary>
+<summary>Table as text: published 2026-12-24 by Banque Centrale de Mauritanie — 19 rates. Updated 2026-12-27.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | MRU | reference | 11.17 |
+| AED | MRU | reference | 11.13 |
 | CAD | MRU | reference | 28.46 |
-| CHF | MRU | reference | 47.33 |
-| CNY | MRU | reference | 6.12 |
-| DKK | MRU | reference | 5.8751 |
+| CHF | MRU | reference | 47.2278 |
+| CNY | MRU | reference | 6.1 |
+| DKK | MRU | reference | 5.8419 |
 | DZD | MRU | reference | 0.29 |
-| EUR | MRU | reference | 43.92 |
-| GBP | MRU | reference | 52.45 |
-| JPY | MRU | reference | 0.254 |
-| KWD | MRU | reference | 132.24 |
-| LYD | MRU | reference | 6.29 |
-| MAD | MRU | reference | 3.965 |
-| NOK | MRU | reference | 4.1254 |
-| SAR | MRU | reference | 10.93 |
-| SEK | MRU | reference | 3.9032 |
-| TND | MRU | reference | 13.23 |
-| USD | MRU | reference | 41.02 |
-| XDR | MRU | reference | 54.47 |
-| XOF | MRU | reference | 0.06789 |
+| EUR | MRU | reference | 43.67 |
+| GBP | MRU | reference | 52.21 |
+| JPY | MRU | reference | 0.25233 |
+| KWD | MRU | reference | 131.8 |
+| LYD | MRU | reference | 6.25 |
+| MAD | MRU | reference | 3.9641 |
+| NOK | MRU | reference | 4.1076 |
+| SAR | MRU | reference | 10.89 |
+| SEK | MRU | reference | 3.8874 |
+| TND | MRU | reference | 13.16 |
+| USD | MRU | reference | 40.87 |
+| XDR | MRU | reference | 54.3 |
+| XOF | MRU | reference | 0.06641 |
 
 </details>
 
